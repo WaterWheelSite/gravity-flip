@@ -1,0 +1,342 @@
+{
+  "schema": "room-schema/1",
+  "id": "LVL-04-06",
+  "chapter": "CHP-04",
+  "order": 24,
+  "title": "The Axis Heart",
+  "tier": "Expert",
+  "type": "Finale",
+  "targetIntensity": 5,
+  "grid": {
+    "w": 20,
+    "h": 12,
+    "origin": "bottom-left",
+    "cellPx": 80
+  },
+  "flipStart": [
+    2,
+    5
+  ],
+  "walls": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      9,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      11,
+      0
+    ],
+    [
+      12,
+      0
+    ],
+    [
+      13,
+      0
+    ],
+    [
+      14,
+      0
+    ],
+    [
+      15,
+      0
+    ],
+    [
+      16,
+      0
+    ],
+    [
+      17,
+      0
+    ],
+    [
+      18,
+      0
+    ],
+    [
+      19,
+      0
+    ],
+    [
+      17,
+      1
+    ],
+    [
+      16,
+      2
+    ],
+    [
+      18,
+      2
+    ],
+    [
+      16,
+      3
+    ],
+    [
+      18,
+      3
+    ],
+    [
+      16,
+      4
+    ],
+    [
+      18,
+      4
+    ],
+    [
+      16,
+      5
+    ],
+    [
+      18,
+      5
+    ],
+    [
+      15,
+      6
+    ],
+    [
+      19,
+      6
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      16,
+      7
+    ],
+    [
+      18,
+      7
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      3,
+      10
+    ]
+  ],
+  "zones": [
+    {
+      "id": "Z1",
+      "rect": [
+        2,
+        5,
+        3,
+        8
+      ],
+      "dial": "D1"
+    },
+    {
+      "id": "Z2",
+      "rect": [
+        14,
+        1,
+        15,
+        9
+      ],
+      "dial": "D2"
+    }
+  ],
+  "dials": [
+    {
+      "id": "D1",
+      "cell": [
+        1,
+        4
+      ],
+      "initial": "W",
+      "rotatable": true,
+      "zoneIds": [
+        "Z1"
+      ]
+    },
+    {
+      "id": "D2",
+      "cell": [
+        13,
+        4
+      ],
+      "initial": "S",
+      "rotatable": true,
+      "zoneIds": [
+        "Z2"
+      ]
+    }
+  ],
+  "crates": [
+    {
+      "id": "C1",
+      "cell": [
+        5,
+        8
+      ]
+    }
+  ],
+  "orbs": [
+    {
+      "id": "O1",
+      "cell": [
+        16,
+        6
+      ],
+      "link": "TG-1"
+    },
+    {
+      "id": "O2",
+      "cell": [
+        18,
+        6
+      ],
+      "link": "TG-1"
+    }
+  ],
+  "pods": [
+    {
+      "id": "P1",
+      "cell": [
+        7,
+        1
+      ],
+      "dock": [
+        15,
+        1
+      ]
+    },
+    {
+      "id": "P2",
+      "cell": [
+        8,
+        1
+      ],
+      "dock": [
+        16,
+        1
+      ]
+    },
+    {
+      "id": "P3",
+      "cell": [
+        17,
+        9
+      ],
+      "dock": [
+        17,
+        7
+      ]
+    }
+  ],
+  "switches": [
+    {
+      "id": "S1",
+      "cell": [
+        5,
+        11
+      ]
+    }
+  ],
+  "gates": [
+    {
+      "id": "GT1",
+      "cell": [
+        11,
+        1
+      ],
+      "switches": [
+        "S1"
+      ]
+    }
+  ],
+  "barriers": [
+    {
+      "id": "B1",
+      "cell": [
+        9,
+        1
+      ]
+    }
+  ],
+  "beacon": [
+    14,
+    11
+  ],
+  "core": {
+    "id": "K1",
+    "cell": [
+      14,
+      4
+    ]
+  },
+  "hints": {
+    "tier1": "Three pods must dock, a switch must latch, the Core must wake, and Flip must reach the beacon. One dial should stay exactly as you found it.",
+    "tier2": "Leave Dial 1 facing West so its zone slides Flip to the west wall on the first Up command; rotate Dial 2 twice to aim its lift Up. Lift, drop, slide right, then ride the lift through the Core.",
+    "tier3": "Keep Dial 1 at W; rotate Dial 2 twice (S→W→N); U, D, R, D; Run."
+  },
+  "intendedSolution": {
+    "dialsRotatedClockwise": {
+      "D2": 2
+    },
+    "commands": [
+      "U",
+      "D",
+      "R",
+      "D"
+    ]
+  },
+  "expectedSolutionCommands": 4,
+  "expectedSolutionTurns": 2,
+  "storyBeat": "STB-032",
+  "music": "MUS-009",
+  "tutorial": [],
+  "expectedTimeSec": 240,
+  "firstTryTargetPct": 54,
+  "accessibilityVariant": "standard",
+  "finalChoice": true
+}
